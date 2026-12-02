@@ -1,0 +1,23 @@
+{
+  "name": "kuraib-ali",
+  "owner": {
+    "name": "Kuraib Ali"
+  },
+  "description": "Plugins by Kuraib Ali (kuraib.site).",
+  "plugins": [
+    {
+      "name": "release-review-council",
+      "source": "./",
+      "description": "21 agents review a website release before it goes live: 18 specialists, 2 skeptics, 1 lead.",
+      "version": "1.0.0",
+      "category": "quality",
+      "tags": [
+        "release",
+        "review",
+        "seo",
+        "accessibility",
+        "qa"
+      ]
+    }
+  ]
+}
