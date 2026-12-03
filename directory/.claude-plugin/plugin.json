@@ -9,6 +9,9 @@
   "homepage": "https://github.com/Kuraibali/release-review-council",
   "repository": "https://github.com/Kuraibali/release-review-council",
   "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/Kuraibali/release-review-council/blob/main/directory/PRIVACY.md",
+  "supportUrl": "https://github.com/Kuraibali/release-review-council/issues",
+  "documentationUrl": "https://github.com/Kuraibali/release-review-council/blob/main/directory/README.md",
   "keywords": [
     "release",
     "review",
