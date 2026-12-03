@@ -1,0 +1,22 @@
+{
+  "name": "release-review-council",
+  "version": "1.0.0",
+  "description": "21 agents review a website release before it goes live: 18 specialist reviewers (SEO, schema, facts, links, accessibility, performance, visuals, code, tests, security, owner rules), 2 skeptics who try to refute every finding, and 1 lead who gives the verdict.",
+  "author": {
+    "name": "Kuraib Ali",
+    "url": "https://kuraib.site"
+  },
+  "homepage": "https://github.com/Kuraibali/release-review-council",
+  "repository": "https://github.com/Kuraibali/release-review-council",
+  "license": "MIT",
+  "keywords": [
+    "release",
+    "review",
+    "qa",
+    "seo",
+    "accessibility",
+    "website",
+    "multi-agent",
+    "audit"
+  ]
+}

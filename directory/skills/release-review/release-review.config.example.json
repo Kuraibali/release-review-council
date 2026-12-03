@@ -1,0 +1,34 @@
+{
+  "project": "example.com marketing site",
+  "repoPath": "/home/me/code/example-site",
+  "range": "main..release",
+  "today": "2026-12-03",
+  "changeSummary": "New pricing page, blog posts moved from /news to /blog with redirects, new contact form field.",
+  "buildDir": "/home/me/code/example-site/dist",
+  "previewUrl": "http://localhost:4173",
+  "liveUrl": "https://example.com",
+  "keyPages": [
+    "/",
+    "/pricing",
+    "/contact",
+    "/blog/latest-post"
+  ],
+  "references": [
+    "/home/me/code/example-site/docs/seo-audit.md"
+  ],
+  "rules": [
+    "The home page headline must not change.",
+    "No unsourced statistics: every figure names its source.",
+    "British spelling, no exclamation marks."
+  ],
+  "tools": "Playwright is installed in the repository.",
+  "scratchDir": "/tmp/release-review",
+  "skipRoles": [],
+  "extraRoles": [
+    {
+      "key": "i18n",
+      "title": "Translation reviewer",
+      "task": "Check every changed page in each language: translated text present, hreflang tags pair up, no untranslated strings."
+    }
+  ]
+}
